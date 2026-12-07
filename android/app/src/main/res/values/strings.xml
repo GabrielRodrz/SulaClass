@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SulaClass</string>
+    <!-- URL padrão carregada pelo aplicativo ao iniciar -->
+    <string name="app_url">http://10.0.0.161/Sala%20de%20Aula</string>
+    <string name="msg_sair">Pressione voltar novamente para sair</string>
+    <string name="sem_conexao">Sem conexão com o servidor</string>
+    <string name="sem_conexao_desc">Verifique se você está conectado à mesma rede Wi-Fi do computador servidor.</string>
+    <string name="tentar_novamente">Tentar Novamente</string>
+    <string name="shortcut_turmas_short">Turmas</string>
+    <string name="shortcut_turmas_long">Minhas Turmas</string>
+    <string name="shortcut_tarefas_short">Tarefas</string>
+    <string name="shortcut_tarefas_long">Minhas Pendências</string>
+    <string name="shortcut_participar_short">Participar</string>
+    <string name="shortcut_participar_long">Participar de Turma</string>
+</resources>
+

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="uemasul_primary">#26247B</color>
+    <color name="uemasul_primary_dark">#1C1A5E</color>
+    <color name="uemasul_green">#008245</color>
+    <color name="uemasul_gold">#E5A812</color>
+    <color name="uemasul_red">#C43426</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_bg">#F8FAFC</color>
+</resources>
+

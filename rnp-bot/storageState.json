@@ -1,0 +1,135 @@
+{
+    "cookies": [
+        {
+            "name": "__Host-JSESSIONID",
+            "value": "node01l39604rd6jyi1a6tm584owj8e122.node0",
+            "domain": "idpuemasul.uemasul.edu.br",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "__Host-shib_idp_session",
+            "value": "ddd6296a66d3301ea997c4044d44ad3dfa296e8dcdc05cd6c2b4060a2825da8e",
+            "domain": "idpuemasul.uemasul.edu.br",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "_shibsession_64656661756c7468747470733a2f2f636f6e666572656e6369617765622e726e702e62722f73686962626f6c6574682d737032",
+            "value": "_334108aa6ed46d4f0fe4d98a0905b68e",
+            "domain": "conferenciaweb.rnp.br",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": false,
+            "secure": true,
+            "sameSite": "None"
+        },
+        {
+            "name": "_mconf_session",
+            "value": "FNHg8NY9P22qmhOvnQRHR08HJW9Nz6m0BhMDugGi%2F3XRNoSZONXV9X5TZwHcW6BuMwd6AibXwQePCSDhAq5ztVhQCBvKMJUqm36NDYWhfuxQKnMJT7HcNMZ33ZcaaOjiD2RsOaY79VLjPatNfWR8bmMxk2ifm6d8UjaCmDp0LV4%2BfFeQAsXm4GD2xx1xFc40eltz8MlhQue2COZ9%2Bz3sTAUcZotGSoZj5MEP%2BtZeKMNzYLQRjooDE4j%2Fvj4q37gu88ec%2Bw9YgWo6XB0x4nEc7rCaawv0WcD0qT8UaiBFXsr9JzXPB6CWPT6dvAnMcT5v1WFTBQt9e%2FmQ75dvstymfOA8TdH%2BSLgL58UnnBfXMlBp%2Bv%2F8eTvMoClpAEpbaIrv4lfNV24UbwhOhrg9TB9TvBEkIcKYLIjneq3Nk5kCaRlF6b7R0E1q2ipJUmHbwGZNVNvdgdRxj6P4u3sqlYcubscEl6s%2BBG6BukyUeLPDypr7tf8p7a7fB1xBZYMloTV8Pcc4AmszYOk%2FRJWmUvOYSePAltv4ACzhyTO9I%2B0a34flNNQwDHBxgQvDW4PHE1duHiZajAL0uIg2H09iArsUUVX%2Fzjvs0Msss1jq%2Bf%2Fp1TPJQNE%2BN8dUfU%2Fk%2BDnhRGa6SV3tiMkIlChuV2u%2F7Rb5bQwe3fEpIa3IjM7XYHdfuqIveyKR2IfqdOb0%2FcIas0G6TdlS2OqXvB4ZUBhrvfxNqnPtQ0lKTnIJMrYuekfuf9djV15IlYMVsekeTHFGVb1YKLyVr2P3i3vCbSBz--uhBuW6wlzMqHCM8e--2mZXam%2FBkpZ6YQbP18DpkQ%3D%3D",
+            "domain": "conferenciaweb.rnp.br",
+            "path": "/",
+            "expires": 1793558779.60496,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "chatwoot-route",
+            "value": "1792953981.692.44991.723|b0a33a26b18117e94791dce32e4a4af0",
+            "domain": "chat.atendimento.rnp.br",
+            "path": "/",
+            "expires": 1793126780.704068,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "_ga_TZJSQE8YFR",
+            "value": "GS2.1.s1792953980$o1$g0$t1792953980$j60$l0$h0",
+            "domain": ".rnp.br",
+            "path": "/",
+            "expires": 1827513980.784925,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "_ga",
+            "value": "GA1.1.1505367252.1792953981",
+            "domain": ".rnp.br",
+            "path": "/",
+            "expires": 1827513980.785126,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "cw_conversation",
+            "value": "eyJhbGciOiJIUzI1NiJ9.eyJzb3VyY2VfaWQiOiI1MThhMWE2Ni05ZmFjLTRkZjgtYmJiYS0wNjNkNTRkNmI2Y2MiLCJpbmJveF9pZCI6MSwiZXhwIjoxODA4NTA1OTgwLCJpYXQiOjE3OTI5NTM5ODB9.PtKel6065ihlY4hefzqA4g0UP0kZ5E0nDM_Gt4xhfIU",
+            "domain": "conferenciaweb.rnp.br",
+            "path": "/",
+            "expires": 1824489981,
+            "httpOnly": false,
+            "secure": false,
+            "sameSite": "Lax"
+        },
+        {
+            "name": "_chatwoot_session",
+            "value": "%2F9ZCDeJ2bR3Mwpn7RrT%2FqyiNTZmpmPw8AsJAZhBauoIfnM9E0dQA9FGoEXe5AIa9QVXuc%2FZGXNqA8zOYc5%2FvOQ2TohG4%2BwCapprEPRaGPtTnu3yOv6YYQkuZbEmG549YGjfgmGAHt3ZaAZprFuzODytI%2BtAKEWi04qXV%2Fws%2FbAICnBEtjYgzCfc6%2BXi0DqiU0zYxr4VD37Wi5Vxv6XMgLNaQHzZRhryy3EjzC3Fv3ji0MAXbFojjw1%2BFib4RK3sEealQImsjpO2P50gwkS91GmdI%2BlVWd1L1ow%3D%3D--HbsEqnTNl0%2FJfal5--NBmUqZABP3iLG%2BYBH2n3Ag%3D%3D",
+            "domain": "chat.atendimento.rnp.br",
+            "path": "/",
+            "expires": -1,
+            "httpOnly": true,
+            "secure": true,
+            "sameSite": "Lax"
+        }
+    ],
+    "origins": [
+        {
+            "origin": "https://ds.cafe.rnp.br",
+            "localStorage": [
+                {
+                    "name": "seamless",
+                    "value": "{}"
+                }
+            ]
+        },
+        {
+            "origin": "https://idpuemasul.uemasul.edu.br",
+            "localStorage": [
+                {
+                    "name": "shib_idp_session_ss",
+                    "value": "AAdzZWNyZXQxC1BMfamLbv10bE/+GJxjXsPwBEx85DeYXUvOw32/T1ZEXNpjrI+HwH5+EDbREwhyepLb+24PK93lvm5LElaur30BGb1Hx6szLWcIiRP59moq0svomjhKKSyTeq8B0khbZvvFsuOkHaCfRb1ROclB0pEBj5wrYfmTAchem+tj74j8WPZOTkX7sjcPTdF+558eOu63I73sPavF4HND/ToWc9Koh6r3wHQiUxi5jAayif958qKPW5CUXskBCEqj4iGZehAp/yAeJnj4+k/YXehDFsyTMxaj+53jefHVlm+DuTfIR/XraBKgVoGGvQCP/HcgCYkHgBj3ppU5HZS87EZvz5hyhd48OvXonEHazdYiv2JfKNk6+5nzJfbTE21rNX7UJ0T68n8fz8TX4Aoa1no0FB963X4vzJBnjs4WJRXsoA7/A89qorM/FKdyI1dGCLSGztlfpt5V2TuN3LrhQCAlPiI1HIkOLEMirfeK1094np5ncTb7mD+gEKVrKN8CpTklOKJrBmrC3I5GRcpSjDHDaVvlDtfAzTbC2fn6sye/m/7G3lwGLVVXCruFcPVxAKLziLU+bgUhZT7maoNvhC6hGf3cGf6GiK3zhIZUhHuN+ZUumw8MXkrVmSMkFiKHj5mZgrVLYLa5Hq8ZcXoM2kZjuWAFvC4Uw4ODYcEInbAK0QsmeXAm+F6570KQTSAQS/gUPeniEUsVtX+IeekTpiyqHnoqMKSS1otbtKZ+dmFCXPx9K2s1lX+tX0n62Q/6Soqcy3S1ZNeoQnlaAmKR6Juwb5n3hmkYY9uPtDYUlCJRmvgfFIL4lhBsCwcj28Am8w5MS/1ism+nx2gLdGRxxfjVb3HZQs36kIPEXA4+DJ8OjFS0AA7VSSm8a9hGIo7Chc6AF8QR"
+                }
+            ]
+        },
+        {
+            "origin": "https://chat.atendimento.rnp.br",
+            "localStorage": [
+                {
+                    "name": "chatwoot_available_agents_HpGjHRyNdNP29mjer9GRSTLg:ts",
+                    "value": "1792953981915"
+                },
+                {
+                    "name": "chatwoot_campaigns_HpGjHRyNdNP29mjer9GRSTLg:ts",
+                    "value": "1792953981760"
+                },
+                {
+                    "name": "chatwoot_available_agents_HpGjHRyNdNP29mjer9GRSTLg",
+                    "value": "{\"data\":[{\"id\":1,\"name\":\"CEN-GAI\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":2,\"name\":\"Lucas Ornelas\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":35,\"name\":\"Agilson Junior\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":60,\"name\":\"Ana Purificacao\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":12,\"name\":\"Anderson Nascimento\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":36,\"name\":\"Andre Lira\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":17,\"name\":\"Andre Paiva\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":37,\"name\":\"Antonia Silva\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":13,\"name\":\"Artur Goes\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":59,\"name\":\"Bruno Esteves\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":6,\"name\":\"Bruno Souza\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":7,\"name\":\"Daniel Moraes\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":18,\"name\":\"Daniel Sharifi\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":19,\"name\":\"Denilson Lago\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":43,\"name\":\"Fabiana Santos\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":20,\"name\":\"Gabriel Mariano\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":4,\"name\":\"Glauciane Assuncao\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":8,\"name\":\"Felipe Arrais\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":14,\"name\":\"Glauder Moura\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":15,\"name\":\"Gustavo Cruz\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":21,\"name\":\"Gustavo Nunes\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":22,\"name\":\"Igor Silva\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":9,\"name\":\"Joao Cardoso\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":3,\"name\":\"Guilherme Martins\",\"avatar_url\":\"https://chat.atendimento.rnp.br/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBWVE9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--6c6eb15f2355658a907f7d09e3e3e9c3fbe0130b/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQWZvdyIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--8d63f188dafc40a15f237e3d6cc8ebb4f6fcc462/Captura%20de%20tela%202026-01-26%20134838.png\",\"availability_status\":\"offline\"},{\"id\":38,\"name\":\"Eddie Martins\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":29,\"name\":\"Kaline Sousa\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":32,\"name\":\"Layla Silva\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":39,\"name\":\"Lethycia Silva\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":23,\"name\":\"Julio Melo\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":24,\"name\":\"Laysa Ribeiro\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":25,\"name\":\"Luiz Moita\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":41,\"name\":\"Matheus Cunha\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":40,\"name\":\"Murilo Rodrigues\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":16,\"name\":\"Pedro Guimaraes\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":26,\"name\":\"Rafael Matias\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":33,\"name\":\"Lucas Matos\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":34,\"name\":\"Raiane Pacheco\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":27,\"name\":\"Rayssa Pimenta\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":44,\"name\":\"Regiane Almeida\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":10,\"name\":\"Roberto Boulhosa\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":11,\"name\":\"Sandro Cid\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":30,\"name\":\"Talita Silva\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":28,\"name\":\"Thiago Oliveira\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":42,\"name\":\"Vitor Caldas\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":5,\"name\":\"Vitor Macedo\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":31,\"name\":\"Willis Gomes\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":63,\"name\":\"Maria Cunha\",\"avatar_url\":\"\",\"availability_status\":\"offline\"},{\"id\":61,\"name\":\"Victor Farias\",\"avatar_url\":\"\",\"availability_status\":\"offline\"}],\"timestamp\":1792953981915}"
+                },
+                {
+                    "name": "chatwoot_campaigns_HpGjHRyNdNP29mjer9GRSTLg",
+                    "value": "{\"data\":[],\"timestamp\":1792953981760}"
+                }
+            ]
+        }
+    ]
+}

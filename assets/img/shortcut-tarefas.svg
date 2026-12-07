@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="bgTarefas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00A357"/>
+      <stop offset="100%" stop-color="#006837"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="url(#bgTarefas)"/>
+  <!-- Checkmark 1 -->
+  <path d="M44 66 L54 76 L74 52" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="88" y1="64" x2="148" y2="64" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- Checkmark 2 -->
+  <path d="M44 102 L54 112 L74 88" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="88" y1="100" x2="148" y2="100" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- Checkmark 3 -->
+  <path d="M44 138 L54 148 L74 124" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="88" y1="136" x2="136" y2="136" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+</svg>

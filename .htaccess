@@ -1,0 +1,63 @@
+# ==============================================================================
+# SulaClass - REGRAS DE ROTEAMENTO, SEGURANÇA E CACHE
+# ==============================================================================
+
+# 1. Proteção de Segurança: Bloquear acesso direto a arquivos sensíveis (.env, .sql, etc.)
+<FilesMatch "^(\.env|\.git|.*\.sql|.*\.log|composer\.(json|lock)|package\.(json|lock))$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order deny,allow
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Bloquear acesso direto a pastas de sistema e logs
+    RewriteRule ^(config|database|models|views|logs)/ - [F,L]
+
+    # Recuperação automática de qualquer URL quebrada (evita erro 404 Not Found)
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.php [L,QSA]
+</IfModule>
+
+<IfModule mod_deflate.c>
+    # Compacta textos, HTML, CSS, JS e JSON para envio ultra-rápido pela rede
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    # Imagens e ícones estáticos: cache de 1 mês
+    ExpiresByType image/jpg "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/gif "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/webp "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType image/x-icon "access plus 1 month"
+    # Fontes
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType application/font-woff "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+    # Segurança e Cache-Control para assets estáticos
+    <FilesMatch "\.(ico|jpe?g|png|gif|swf|webp|svg)$">
+        Header set Cache-Control "max-age=2592000, public"
+    </FilesMatch>
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "max-age=604800, public"
+    </FilesMatch>
+    # O Service Worker não deve ter cache agressivo no navegador para atualizar sempre
+    <FilesMatch "sw\.js$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+        Header set Pragma "no-cache"
+        Header set Expires 0
+    </FilesMatch>
+</IfModule>

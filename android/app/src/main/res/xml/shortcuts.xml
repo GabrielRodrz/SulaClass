@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="turmas"
+        android:enabled="true"
+        android:icon="@drawable/shortcut_turmas"
+        android:shortcutShortLabel="@string/shortcut_turmas_short"
+        android:shortcutLongLabel="@string/shortcut_turmas_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="br.edu.uemasul.saladeaula"
+            android:targetClass="br.edu.uemasul.saladeaula.MainActivity"
+            android:data="http://10.0.0.161/Sala%20de%20Aula/index.php" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="tarefas"
+        android:enabled="true"
+        android:icon="@drawable/shortcut_tarefas"
+        android:shortcutShortLabel="@string/shortcut_tarefas_short"
+        android:shortcutLongLabel="@string/shortcut_tarefas_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="br.edu.uemasul.saladeaula"
+            android:targetClass="br.edu.uemasul.saladeaula.MainActivity"
+            android:data="http://10.0.0.161/Sala%20de%20Aula/para_fazer.php" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="participar"
+        android:enabled="true"
+        android:icon="@drawable/shortcut_participar"
+        android:shortcutShortLabel="@string/shortcut_participar_short"
+        android:shortcutLongLabel="@string/shortcut_participar_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="br.edu.uemasul.saladeaula"
+            android:targetClass="br.edu.uemasul.saladeaula.MainActivity"
+            android:data="http://10.0.0.161/Sala%20de%20Aula/participar.php" />
+    </shortcut>
+</shortcuts>
+

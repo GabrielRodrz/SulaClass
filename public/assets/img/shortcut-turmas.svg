@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="bgTurmas" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E2B8E"/>
+      <stop offset="100%" stop-color="#1C1A5E"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="url(#bgTurmas)"/>
+  <!-- Quadro (Chalkboard) -->
+  <rect x="80" y="46" width="76" height="52" rx="6" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="92" y1="84" x2="118" y2="84" stroke="#008245" stroke-width="6" stroke-linecap="round"/>
+  <!-- Suporte do quadro -->
+  <line x1="118" y1="98" x2="118" y2="146" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <line x1="98" y1="146" x2="138" y2="146" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <!-- Professor / Usuário -->
+  <circle cx="58" cy="94" r="16" fill="#FFFFFF"/>
+  <path d="M38 146 C38 126 46 118 58 118 C70 118 78 126 78 146 Z" fill="#FFFFFF"/>
+</svg>

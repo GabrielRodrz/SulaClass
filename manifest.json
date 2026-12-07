@@ -1,0 +1,74 @@
+{
+  "name": "SulaClass",
+  "short_name": "SulaClass",
+  "description": "SulaClass - Ambiente Virtual de Aprendizagem Oficial da UEMASUL",
+  "id": "sulaclass-pwa",
+  "start_url": "index.php",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#26247B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/img/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Minhas Turmas",
+      "short_name": "Turmas",
+      "description": "Acessar mural das turmas",
+      "url": "index.php",
+      "icons": [
+        { "src": "assets/img/shortcut-turmas.svg", "sizes": "192x192", "type": "image/svg+xml" },
+        { "src": "assets/img/shortcut-turmas.png", "sizes": "192x192", "type": "image/png" }
+      ]
+    },
+    {
+      "name": "Minhas Pendências",
+      "short_name": "Tarefas",
+      "description": "Atividades para fazer ou corrigir",
+      "url": "para_fazer.php",
+      "icons": [
+        { "src": "assets/img/shortcut-tarefas.svg", "sizes": "192x192", "type": "image/svg+xml" },
+        { "src": "assets/img/shortcut-tarefas.png", "sizes": "192x192", "type": "image/png" }
+      ]
+    },
+    {
+      "name": "Participar de Turma",
+      "short_name": "Participar",
+      "description": "Entrar em uma turma pelo código",
+      "url": "participar.php",
+      "icons": [
+        { "src": "assets/img/shortcut-participar.svg", "sizes": "192x192", "type": "image/svg+xml" },
+        { "src": "assets/img/shortcut-participar.png", "sizes": "192x192", "type": "image/png" }
+      ]
+    }
+  ],
+  "categories": ["education"],
+  "lang": "pt-BR",
+  "dir": "ltr"
+}
+

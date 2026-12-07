@@ -1,0 +1,20 @@
+{
+  "name": "rnp-conferenciaweb-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Robô Headless Playwright para Automação de Salas de Aula no ConferênciaWeb da RNP - AVA UEMASUL",
+  "main": "provisionar_sala.js",
+  "scripts": {
+    "login": "node login_admin.js",
+    "provisionar": "node provisionar_sala.js",
+    "gerar-estoque": "node provisionar_sala.js --gerar-estoque=50",
+    "fila": "node provisionar_sala.js --processar-fila"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mysql2": "^3.12.0",
+    "playwright": "^1.50.0"
+  },
+  "author": "UEMASUL - Equipe de TI e Desenvolvimento",
+  "license": "MIT"
+}
